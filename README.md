@@ -1,6 +1,6 @@
 # OurcraftOptimizer
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/Yuncan050115/ZMusicGUI)
+[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/Yuncan050115/OurcraftOptimizer)
 [![Paper](https://img.shields.io/badge/Paper-1.13--26.2-green.svg)](https://papermc.io)
 [![Folia](https://img.shields.io/badge/Folia-1.19+-purple.svg)](https://github.com/PaperMC/Folia)
 [![License](https://img.shields.io/badge/license-GPL--3.0-orange.svg)](LICENSE)
