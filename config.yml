@@ -1,0 +1,32 @@
+# OurcraftOptimizer 配置
+# 此插件为 Ourcraft 服务器启动优化器，预加载常用库以加速 Vegas/TradeMe 等插件启动。
+# 不影响任何插件的原有功能，仅做"提前准备"。
+
+# 是否在 onLoad 阶段启动后台预热（强烈建议保持开启）
+warmup-on-load: true
+
+# 是否尝试预加载 Vegas 的所有类（节省类加载时间）
+preload-vegas: true
+
+# 是否尝试预加载 TradeMe 的所有类
+preload-trademe: true
+
+# 是否把 libraries 目录加入 ClassLoader 以加速库加载
+add-libraries-to-classpath: true
+
+# 预热的库列表（即使插件不直接依赖，预热它们也能加速依赖它们的插件）
+warmup-libraries:
+  byte-buddy: true
+  sqlite: true
+  mysql: true
+  mariadb: true
+  postgres: false
+  hikaricp: true
+  snakeyaml: true
+  gson: true
+  netty: true
+  kyori-adventure: true
+  kotlin: true
+  protobuf: true
+  mongodb: true
+  reflections: true

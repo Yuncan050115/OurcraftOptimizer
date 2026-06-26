@@ -1,0 +1,16 @@
+name: OurcraftOptimizer
+version: '2.0.0'
+main: com.ourcraft.optimizer.OurcraftOptimizer
+api-version: '1.13'
+author: Ourcraft
+description: Ourcraft服务器插件启动与运行优化器。预加载常用库、监控插件加载时间、支持Folia和Paper。集成bStats匿名统计。
+load: STARTUP
+commands:
+  oco:
+    description: OurcraftOptimizer 主命令
+    usage: /oco [profile|stats|warmup|reload|top|help]
+    aliases: [ourcraftoptimizer, ourcraftopt]
+permissions:
+  ourcraft.optimizer.admin:
+    description: 允许使用OurcraftOptimizer管理命令
+    default: op
